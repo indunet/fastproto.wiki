@@ -1,9 +1,9 @@
-# Converison Formula
-
-The pressure signal in the protocol table below corresponds to a conversion formula, which 
-needs to be multiplied by 0.1, that is very common in IoT communications. In order to help developers reduce intermediate 
+In order to help developers reduce intermediate 
 steps, FastProto supports specifing decoding formulas and encoding formulas. Specify the decoding formula through the `afterDecode` 
 field, and specify the encoding formula through the `beforeEncode` field.
+
+The pressure signal in the protocol table below corresponds to a conversion formula, which 
+needs to be multiplied by 0.1, that is very common in IoT communications. 
 
 | Byte Offset | Bit Offset | Data Type(C/C++)   | Signal Name       | Unit |  Formula  |
 |:-----------:|:----------:|:--------------:|:-----------------:|:----:|:---------:|
