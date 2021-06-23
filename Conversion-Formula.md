@@ -39,7 +39,7 @@ The input type of the encoding formula must be the same as the field type, and t
 public class PressureEncodeFormula implements Function<Double, Long> {
     @Override
     public Long apply(Double value) {
-        return (int) (value * 10);
+        return (long) (value * 10);
     }
 }
 ```

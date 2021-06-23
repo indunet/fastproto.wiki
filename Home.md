@@ -6,6 +6,8 @@ parses the message according to the protocol. Although it is not a challenge for
 that can realize the conversion between binary datagram and Java data objects, then developers can focus more on the realization 
 of the business, why not do it.
 
+## *What is FastProto*
+
 FastProto is a protocolized binary serialization & deserialization tool written in Java, which allows developers to 
 customize binary format through annotations. It solves the problem of cross-language and cross-platform data sharing 
 of Java in a new form, especially suitable for the field of Internet of Things(IoT).
