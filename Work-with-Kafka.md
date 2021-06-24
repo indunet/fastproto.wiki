@@ -7,7 +7,7 @@ object, the configuration code examples for producers and consumers are as follo
 
 Use Kafka's built-in string serializer as key serializer, and use FastProto serializer as value serializer. 
 `protocol.class` and `datagram.length` are two required configuration properties.
-```
+```java
 Properties props = new Properties();
 
 props.put("bootstrap.servers", ...);
@@ -25,7 +25,7 @@ producer.send(record);
 Use Kafka's built-in string deserializer as key deserializer, and use FastProto deserializer as value deserializer. 
 `protocol.class` is a required configuration property.
 
-```
+```java
 Properties props = new Properties();
 
 props.put("bootstrap.servers", ...);
