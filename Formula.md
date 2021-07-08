@@ -1,3 +1,5 @@
+English | [中文](Formula-zh.md)
+
 In order to help developers reduce intermediate 
 steps, FastProto supports specifing decoding formulas and encoding formulas. Specify the decoding formula through the `afterDecode` 
 field, and specify the encoding formula through the `beforeEncode` field.
