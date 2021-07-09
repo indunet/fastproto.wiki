@@ -11,14 +11,25 @@ FastProto项目发起于2019年，目的是解决物联网项目中的实际问�
 
 除了序列化和反序列化，数据加密、数据压缩、数据完整性校验和协议版本校验也是物联网数据交换中常见的问题，FastProto同样采用注解解决了这些问题。
 
-```flow
+*   解码流程 
 
-st=>start: Start
-op=>operation: Your Operation
-cond=>condition: Yes or No?
-e=>end
-st->op->cond
-cond(yes)->e
-cond(no)->op
+![decode-flow](images/decode-flow-zh.png "declode-flow-zh")
 
-```
+*   编码流程
+
+![encode-flow](images/encode-flow-zh.png "encode-flow-zh")
+
+用户可以通过CodecFeature自定义流程。比如通过注解启动了数据压缩，但是因为调试需要，需要查看非机密数据，那么用户可以通过CodecFeature.DISABLE
+，在本地调用toByteArray时跳过压缩流程，得到原始结果。
+
+# 文档
+
+*   快速入门
+*   注解
+*   变换公式
+*   数据完整性校验
+*   协议版本校验
+*   数据加密
+*   数据压缩
+*   Kafka
+*   Netty

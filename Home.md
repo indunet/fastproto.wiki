@@ -23,3 +23,7 @@ of Java in a new form, especially suitable for the field of Internet of Things(I
 * Support datagram compress and decompress(gzip, deflate)
 * AutoType, automatically infer all Java primitive data types and their wrapper classes when using `@AutoType`
 * Kafka serializer & deserializer
+
+![decode-flow](images/decode-flow.png "declode-flow")
+
+![encode-flow](images/encode-flow.png "encode-flow-zh")
