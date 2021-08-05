@@ -1,0 +1,1 @@
+FastProto支持协议版本验证，通过`@EnbaleProtocolVersion`启动，
