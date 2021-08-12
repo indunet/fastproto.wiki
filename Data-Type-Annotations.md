@@ -1,4 +1,4 @@
-English | [中文]((Data-Type-Annptations-zh.md))
+English | [中文](https://github.com/indunet/fastproto/wiki/Data-Type-Annotations-zh)
 
 # Data Type Annotations
 

@@ -1,4 +1,4 @@
-[English](Home.md) | 中文
+[English](https://github.com/indunet/fastproto/wiki) | 中文
 
 FastProto项目发起于2019年，目的是为了解决物联网中的数据交换问题。
 在物联网引用场景中，设备与服务器之间的数据交换通常采用自定义二进制格式，而不是更加通用的JSON、XML和ProtoBuf。
@@ -23,6 +23,6 @@ FastProto项目发起于2019年，目的是为了解决物联网中的数据交�
 
 # 文档
 
-*   [快速入门](https://github.com/indunet/fastproto/blob/master/README-zh.md)
-*   [数据类型注解](Data-Type-Annotations-zh.md)
-*   [变换公式](Formula-zh.md)
+*   [快速入门](https://github.com/indunet/fastproto/blob/master/README-zh)
+*   [数据类型注解](https://github.com/indunet/fastproto/wiki/Data-Type-Annotations-zh)
+*   [变换公式](https://github.com/indunet/fastproto/wiki/Formula-zh)

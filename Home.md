@@ -1,4 +1,4 @@
-English | [中文](Home-zh.md)
+English | [中文](https://github.com/indunet/fastproto/wiki/Home-zh)
 
 The FastProto project was initiated in 2019 to solve the data exchange problem in the Internet of Things.
 In IoT scenario, the data exchange between devices and servers usually use a customized binary format, rather than the more general JSON, XML, and ProtoBuf.
@@ -24,6 +24,6 @@ In addition to serialization and deserialization, data intelligence, data compre
 
 # Documents
 
-*   [Quick Start](https://github.com/indunet/fastproto/blob/master/README-zh.md)
-*   [Data Type Annotations](Data-Type-Annotations-zh.md)
-*   [Formula](Formula.md)
+*   [Quick Start](https://github.com/indunet/fastproto/blob/master/README.md)
+*   [Data Type Annotations](https://github.com/indunet/fastproto/wiki/Data-Type-Annotations)
+*   [Formula](https://github.com/indunet/fastproto/wiki/Formula)

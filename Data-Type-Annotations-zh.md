@@ -1,4 +1,4 @@
-[English](Data-Type-Annptations.md) | 中文
+[English](https://github.com/indunet/fastproto/wiki/Data-Type-Annotations) | 中文
 
 # 数据类型注解
 
